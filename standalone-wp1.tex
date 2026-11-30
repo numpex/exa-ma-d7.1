@@ -1,20 +1,17 @@
 % Compile from the repository root; see scripts/workpackage_previews.py.
 \documentclass[11pt]{report}
 \def\WPNumber{1}
+\def\WPName{Discretization}
+\def\WPDeliverables{D1.1, D1.2 and D1.3}
 \input{standalone/workpackage-preamble}
 \hypersetup{pdftitle={Exa-MA WP1 contribution}}
 \begin{document}
-\title{WP1 - Discretization\\
-\large Exa-MA D1.1, D1.2 v2.101.0 integration draft - Standalone Chapter\\
-\normalsize Final target v3.0.0 -- 14 October 2026}
-\author{WP1 Team}
-\date{28/11/2026}
-\maketitle
+\makefront
 \input{standalone/workpackage-reading-note}
 \tableofcontents
 \clearpage
 \input{sections/abbreviations}
-\chapter{WP1 -- Discretization}
+\chapter{WP1 -- \WPName}
 \label{chap:wp1}
 \subimport{chapters/WP1/}{WP1}
 \clearpage

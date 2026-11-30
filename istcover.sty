@@ -25,6 +25,9 @@
 %% makefront
 %% Frontpage content
 %%
+\newcommand{\delivCoverLabel}[1]{\def\deliv@coverlabel{#1}}
+\delivCoverLabel{Deliverable \deliv@number}
+
 \def\makefront{
   \newpage
   \newgeometry{top=8.5mm,left=8.5mm,right=15mm,bottom=-14mm}
@@ -53,8 +56,9 @@
 		{\fontsize{16}{20}\bf \color{numpexblue} Methods and Algorithms at Exascale} \\[10ex]
     	\textit{Work Package \deliv@wp} \\[.6ex]
     	{\fontsize{14}{16}\bf \deliv@wpname} \\[10ex]
-    	\textit{Deliverable \deliv@number} \\[.6ex]
-		{\fontsize{14}{16}\bf \deliv@name} \\[10ex]
+		\textit{\deliv@coverlabel} \\[.6ex]
+		{\fontsize{14}{16}\bf \deliv@name} \\[1.5ex]
+		{\small Version \deliv@version}
     \end{center}
   \end{minipage}
 
@@ -66,8 +70,10 @@
 			& \\
 			\textit{Project Start:} & 1 Janvier 2023 \\
 			\textit{Project Duration:} & 48 months \\
+			\ifx\deliv@owner\empty\else
 			& \\
 			\textit{Beneficiary in Charge:} & \deliv@owner \\
+			\fi
 			& \\
 			\ifx\doi@number\empty
 			\else

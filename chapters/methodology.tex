@@ -14,17 +14,21 @@ each registered benchmark.
 
 \begin{description}
   \item[Mini-app] A focused test of a method or kernel.
-  \item[Extended mini-app] A mini-app with supporting workflows, such as
-    preparation of input data or I/O tests.
-  \item[Demonstrator] An integrated scientific workflow drawing on several
-    work packages.
-  \item[Proxy-app] A representative workload combining components from
-    three or more work packages for a system-level study.
+  \item[Extended mini-app] A test that combines methods or stages of a
+    workflow, such as coupling, data preparation or I/O.
+  \item[Demonstrator] An integrated application that draws on several
+    work packages and addresses a scientific, societal, environmental or
+    industrial need.
 \end{description}
 
-The Ktirio Urban Building demonstrator, for example, combines meshing,
-coupling and ensemble processing. The reported terrain-generation
-benchmark measures the meshing component
+A proxy-app reproduces the computational patterns of a larger application
+for performance studies. Exa-DI (PC5) coordinates co-design and deployment
+with selected application teams on problems with scientific or practical
+impact. Exa-MA also develops demonstrators outside this collaboration.
+
+Ktirio Urban Building is a PC5 Exa-DI demonstrator that combines
+meshing, coupling and ensemble processing. A terrain-generation mini-app
+benchmarks configurations of its Ktirio-Geom meshing library
 (\cref{sec:pc5:ktirio-urban-building,sec:app:specs:app-feelpp-ktirio-geom}).
 
 \section{Verification, validation and scaling}

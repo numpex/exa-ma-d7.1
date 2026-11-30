@@ -180,16 +180,29 @@ on scientific results, risks, recruitment and collaborations.
 Exa-MA contributed that material to the programme's midterm assessment
 in September.
 
-The October work plan called for updates to 20 deliverables and set
-14 October as the due date for the four milestones in
+The October work plan called for updates to 20 deliverables. The
+14 October deadline covered MS2, MS3 and the two MS4 entries in
 \cref{tab:exama-milestones-october-2026}.
 
+Exa-MA builds applications on reusable software frameworks such as
+libraries and toolboxes. A mini-app tests a method or kernel, and an
+extended mini-app combines methods or stages of a workflow.
+A demonstrator integrates work from several packages to address an
+application problem. A proxy-app reproduces the computational patterns
+of a larger application for HPC studies.
+
+The work plan's two MS4 entries, \emph{Releases of level~1 demonstrators}
+and \emph{Releases of mini-apps}, correspond to mini-apps and extended
+mini-apps, respectively. The table also reports integrated demonstrators
+under MS4 and proxy-app releases under MS5.
+
+% Milestone identifiers and MS5 schedule: PC1-ExaMA scientific proposal.
 % Exa-MA coordination minutes, 19 November 2026, milestone follow-up.
 % https://docs.google.com/document/d/15KD_WxgQ_Ps4G5Bv9tOC8ejM-LT3CVVKpcomfIj0q78/edit
 % MS3 status updated on 26 November after Luc Giraud's Composyx update.
-\begin{table}[!htb]
+\begin{table}[H]
 \centering
-\caption{Milestones due on 14 October 2026 and their status on 26 November.}
+\caption{October milestones and progress on proxy-app releases as of 26 November 2026.}
 \label{tab:exama-milestones-october-2026}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -221,25 +234,56 @@ Exa-Zellij ran on 1,000 LUMI-G nodes%
 \ExaMAMilestoneReference{sec:wp5:benchmarks}.
 See \cref{tab:exama-computing-platforms-2026} for deployments.\\
 \addlinespace
-\textbf{MS4}\newline Level~1 demonstrator releases & Achieved &
-Ktirio Urban Building combines Ktirio-Geom for terrain and building
-geometry with the released Feel++ ray tracer for solar masks. WP7
-describes how these components fit into the urban-energy workflow%
-\ExaMAMilestoneReference{sec:pc5:ktirio-urban-building}.\\
+\textbf{MS4}\newline Mini-app releases & Achieved &
+Several mini-apps were developed, including CGAL mesh autorefinement
+and Feel++ parallel I/O. The Ktirio-Geom case provides runnable
+configurations and timings for terrain meshing%
+\ExaMAMilestoneReference{sec:app:specs:app-feelpp-ktirio-geom}.\\
 \addlinespace
-\textbf{MS5}\newline Mini-app releases & Achieved &
-The catalogue links mini-apps to their software and test configurations.
-The Feel++ thermal-bridge mini-app, for example, provides a runnable
-case with ISO~10211 verification and scaling results on Discoverer%
-\ExaMAMilestoneReference{sec:app:specs:app-feelpp-discr-1}.\\
+\textbf{MS4}\newline Extended mini-app releases & Achieved &
+The nonlinear compressive reduced-basis mini-app has Burgers test
+configurations and first results on Gaya, including 2D hyper-reduction
+comparisons and a 3D full-order reference run%
+\ExaMAMilestoneReference{sec:app:specs:app-feelpp-nlcrb}.\\
+\addlinespace
+\textbf{MS4}\newline Exa-MA demonstrators & Achieved &
+Thermal Bridge reports ISO~10211 verification and scaling results
+for building-envelope heat loss%
+\ExaMAMilestoneReference{sec:app:specs:app-feelpp-discr-1}.
+HiFiMagnet reports CPU results for thermoelectric coupling in the
+LNCMI HL-31 magnet and supports the JNL-G digital twin%
+\ExaMAMilestoneReference{sec:app:specs:thermoelectric:hl-31}.\\
+\addlinespace
+\textbf{MS5}\newline Proxy-app releases & One available &
+Exa-MA WP1 contributed to \href{https://numpex.org/exadi-development-and-integration/}{Proxy-Fun}
+in Exa-DI WG1. It reproduces high-order spectral-element operations for
+acoustic and elastic wave propagation. Proxy-Kernels extracts
+the discretisation kernels for separate study%
+\ExaMAMilestoneReference{sec:wp1:t1.4}.\\
 \bottomrule
 \end{tabular}
 \end{table}
 
+% Ktirio Urban Building v0.9.0 recorded in the project release register, 2 September 2026.
+\begin{samepage}
+\paragraph{Exa-DI co-design and deployment.}
+The Exa-MA demonstrators in the table assemble project methods and
+software around a specific application. Exa-DI (PC5) brings together
+application teams and NumPEx projects to co-design and deploy workflows
+for societal, environmental and industrial challenges. For
+example, \href{https://exa-ma.numpex.fr/highlights/ktirio-paris-8km.html}{Ktirio Urban Building}
+combines geometry, solar radiation and building-energy simulation at
+urban scale. Version~0.9.0 was released in September.
 \ifdefined\ExaMAStandaloneManagement
-The \href{https://exa-ma.numpex.fr/deliverables.html}{Exa-MA deliverables
-collection} includes the software, demonstrator and benchmark chapters.
+The \href{https://exa-ma.numpex.fr/deliverables.html}{Exa-DI co-design
+chapter} describes this work and the other PC5 demonstrators involving
+Exa-MA.
+\else
+\Cref{chap:exadi-demonstrators} describes this work and the other PC5
+demonstrators involving Exa-MA.
 \fi
+\par
+\end{samepage}
 
 WP leads were due to review the report on 26 November.
 

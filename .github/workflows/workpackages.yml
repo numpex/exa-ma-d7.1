@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build:
-    name: Build WP1 to WP7 with report references
+    name: Build work package and standalone reports
     runs-on: [self-hosted, self-texlive]
     steps:
       - uses: actions/checkout@v4
@@ -37,11 +37,14 @@ jobs:
             build_ref="$REF_NAME"
           fi
           python scripts/workpackage_previews.py --ref "$build_ref" --jobs 2
-      - name: Compile standalone D0.2
+      - name: Compile standalone D0.2 and Exa-DI demonstrators
         run: |
-          latexmk --shell-escape -pdf -halt-on-error -interaction=nonstopmode -synctex=1 \
-            -outdir=output/pdf/workpackages -jobname=exa-ma-d02 standalone-d02.tex
-          python -c 'from pathlib import Path; from scripts.workpackage_previews import check_log; check_log(Path("output/pdf/workpackages/exa-ma-d02.log"))'
+          for report in d02 exadi-demonstrators; do
+            latexmk --shell-escape -pdf -halt-on-error -interaction=nonstopmode -synctex=1 \
+              -outdir=output/pdf/workpackages -jobname="exa-ma-$report" "standalone-$report.tex"
+            python -c 'import sys; from pathlib import Path; from scripts.workpackage_previews import check_log; check_log(Path(sys.argv[1]))' \
+              "output/pdf/workpackages/exa-ma-$report.log"
+          done
       - name: Upload standalone PDFs and companion report
         uses: actions/upload-artifact@v4
         with:
@@ -49,6 +52,7 @@ jobs:
           path: |
             output/pdf/workpackages/exa-ma-wp[1-7].pdf
             output/pdf/workpackages/exa-ma-d02.pdf
+            output/pdf/workpackages/exa-ma-exadi-demonstrators.pdf
             output/pdf/workpackages/exa-ma-deliverables.pdf
             output/pdf/workpackages/manifest.json
           if-no-files-found: error

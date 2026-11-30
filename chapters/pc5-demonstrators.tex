@@ -5,13 +5,16 @@
 
 \providecommand{\ExaDIRef}[3]{\hyperref[#1]{#2}}
 
-An application demonstrator combines numerical methods, software and
-datasets in a workflow that addresses a scientific, societal, environmental
-or industrial question. The \ExaDIRef{chap:applications}{mini-applications and benchmarks}{https://exa-ma.numpex.fr/deliverables.html}
-exercise the methods, kernels and stages these workflows depend on.
+An application demonstrator combines contributions from several work
+packages to address a scientific, societal, environmental or industrial
+question. The \ExaDIRef{chap:applications}{mini-applications and benchmarks}{https://exa-ma.numpex.fr/deliverables.html}
+exercise the methods, kernels and stages those applications depend on.
+The \ExaDIRef{tab:exama-milestones-october-2026}{D0.2 milestone table}{https://exa-ma.numpex.fr/deliverables.html}
+reports the demonstrators developed in Exa-MA, including Thermal Bridge
+and the applications of HiFiMagnet at the LNCMI.
 
 \href{https://numpex.org/exadi-development-and-integration/}{Exa-DI (PC5)}
-coordinates co-design across NumPEx. Application teams bring their
+coordinates co-design and deployment across NumPEx. Application teams bring their
 requirements to thematic working groups with Exa-MA, Exa-SoFT, Exa-DoST
 and Exa-AToW. The Computational Data Team (CDT) works with them to isolate
 shared algorithmic motifs in proxy applications, benchmark methods, and
@@ -102,11 +105,11 @@ describes the architecture and its deployment on EuroHPC systems
 \subsection{Methods and HPC implementation}
 
 \paragraph{Geometry and solar radiation (WP1).}
-Ktirio-Geom uses CGAL to turn elevation and geographic data into
-a mesh of buildings and terrain. The
-\ExaDIRef{sec:app:specs:app-feelpp-ktirio-geom}{WP1 terrain and remeshing work}{https://kub.ktirio.fr/}
-builds tiles in parallel and assembles a surface mesh with features
-such as roads and water bodies. This mesh locates the buildings and
+The Ktirio-Geom library uses CGAL to turn elevation and geographic
+data into meshes of buildings and terrain. It builds tiles in parallel and
+assembles a surface mesh with features such as roads and water bodies.
+WP1 evaluates terrain-meshing configurations in a separate
+\ExaDIRef{sec:app:specs:app-feelpp-ktirio-geom}{benchmark mini-app}{https://kub.ktirio.fr/}. This mesh locates the buildings and
 represents the surfaces that can obstruct sunlight. For each sun
 direction, the
 \ExaDIRef{sec:Feelpp:implementation-2026:bvh}{Feel++ distributed ray tracer}{https://github.com/feelpp/feelpp/releases/tag/v0.112.0}

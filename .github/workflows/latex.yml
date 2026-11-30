@@ -466,6 +466,7 @@ jobs:
             framework-release/exa-ma-frameworks-${{ github.ref_name }}.zip
             workpackage-release/exa-ma-workpackages-${{ github.ref_name }}.zip
             workpackage-pdfs/exa-ma-d02.pdf
+            workpackage-pdfs/exa-ma-exadi-demonstrators.pdf
             workpackage-pdfs/exa-ma-wp1.pdf
             workpackage-pdfs/exa-ma-wp2.pdf
             workpackage-pdfs/exa-ma-wp3.pdf
