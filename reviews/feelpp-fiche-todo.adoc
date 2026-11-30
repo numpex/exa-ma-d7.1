@@ -46,7 +46,7 @@ Proposed deterministic objective and constraints using the shared forward model.
 |Scientific description ready for owner review; dataset completion separate. +
 C++ source, launch configuration and November 2026 run records.
 |Publish partitioned inputs and manifests, complete scaling points and repeat writer comparisons with controlled cache state.
-|Terrain generation +
+|Ktirio-Geom terrain benchmark +
 `app-feelpp-ktirio-geom`
 |Normal
 |Scientific description ready for owner review; dataset completion separate. +

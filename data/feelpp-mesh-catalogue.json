@@ -290,7 +290,7 @@
     },
     {
       "id": "app-feelpp-ktirio-geom",
-      "title": "Terrain generation",
+      "title": "Ktirio-Geom terrain benchmark",
       "fiche_source": "chapters/applications/specs/app-feelpp-ktirio-geom.tex",
       "fiche_label": "sec:app:specs:app-feelpp-ktirio-geom",
       "work_packages": "WP1",
