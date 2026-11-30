@@ -1,18 +1,17 @@
 %!TEX root = ../../../exa-ma-deliverables.tex
 \VThreeApplicationDraft{app-feelpp-ktirio-geom}
-{Terrain generation}
+{Ktirio-Geom terrain benchmark}
 {V. Chabannes; C. Prud'homme}
-{WP1}{demonstrator}
-{Generate a city mesh including elevation, roads, water bodies and land markers.}
-{Feel++, CGAL, multithreaded execution}{benchmark-ready}
+{WP1}{mini-app}
+{Test and benchmark Ktirio-Geom configurations for terrain meshing.}
+{Ktirio-Geom, Feel++, CGAL, multithreaded execution}{benchmark-ready}
 
 \paragraph{Role in the PC5 demonstrator.}
-Ktirio-Geom generates terrain and building geometry for the PC5
-\KtirioUrbanBuildingContext{} demonstrator.
-The application \texttt{app-feelpp-ktirio-geom} benchmarks this geometry
-component. Its existing terrain-generation campaign,
-\texttt{BM-FEEL-KTIRIO-01}, provides performance results for that part of
-the demonstrator workflow.
+Ktirio-Geom is the geometry and meshing library deployed in the PC5
+\KtirioUrbanBuildingContext{} demonstrator. The separate mini-app
+\texttt{app-feelpp-ktirio-geom} tests and benchmarks different terrain-generation
+configurations of the library. Campaign \texttt{BM-FEEL-KTIRIO-01}
+reports timings for this stage of the demonstrator workflow.
 
 \paragraph{Available benchmark cases.}
 The application repository provides launch and plotting configurations for
@@ -27,7 +26,7 @@ the full geographic dataset. The timings below come from a separate Tokyo campai
 
 The 2026 developments in the CGAL-based Ktirio-Geom implementation cover
 roof generation, tiled terrain construction, geographic-overlay processing,
-surface remeshing and volume tetrahedralization. The terrain demonstrator
+surface remeshing and volume tetrahedralization. The terrain mini-app
 below exercises part of these capabilities; its timings concern terrain
 generation rather than the full library. The implementation details complement
 the methodological contribution described under WP1 Task~1.1.

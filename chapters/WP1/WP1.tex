@@ -177,8 +177,8 @@ Such a visibility-based criterion offers a principled way to select Steiner poin
 %====== ktirio-geom =========
 
 \paragraph{Ktirio-Geom: constrained meshing of heterogeneous urban geometry.}
-Ktirio-Geom generates terrain and building geometry for the PC5
-\KtirioUrbanBuildingContext{} demonstrator.
+The Ktirio-Geom library generates terrain and building geometry for the
+PC5 \KtirioUrbanBuildingContext{} demonstrator.
 
 In 2026, Cemosis developed a CGAL-based meshing methodology in Ktirio-Geom
 that combines terrain elevation and geographic features within a common
@@ -214,8 +214,8 @@ These operations carry feature and subdomain information into the meshes used
 for subsequent simulation.
 
 The contribution is summarized in \Cref{tab:advance:WP1-A2026-5}.
-The application \texttt{app-feelpp-ktirio-geom}
-(\Cref{sec:app:specs:app-feelpp-ktirio-geom}) exercises the terrain workflow and
+The mini-app \texttt{app-feelpp-ktirio-geom}
+(\Cref{sec:app:specs:app-feelpp-ktirio-geom}) tests terrain-meshing configurations and
 connects this 2026 WP1 contribution to WP7 through benchmark
 \texttt{BM-FEEL-KTIRIO-01}. The full 2026 implementation, including roof
 generation and surface and volume remeshing, is described in
@@ -406,7 +406,7 @@ implementation on CCRT TOPAZE. The strong-scaling study used a mesh
 of $83\times10^6$ nodes and 64 to 4\,096 MPI processes. The CSMA 2026
 paper documents the bar and fuel-pellet cases.
 \Cref{sec:app:specs:app-feelpp-thermomeca-1} gives these reference results
-and the protocol for the Feel++ demonstrator under development.
+and the protocol for the Feel++ extended mini-app under development.
 
 \paragraph{Time-harmonic elasto-acoustics.}
 The study compares a monolithic hybridizable discontinuous Galerkin
@@ -484,9 +484,9 @@ autorefinement} reports single-node thread scaling. The
 \hyperref[sec:app:specs:app-cgal-cdt2]{2D constrained Delaunay} and
 \hyperref[sec:app:specs:app-cgal-ccdt3]{3D conforming constrained Delaunay}
 fiches specify benchmarks for planar triangulation and tetrahedral meshing.
-\hyperref[sec:app:specs:app-feelpp-ktirio-geom]{Ktirio-Geom terrain
-generation} uses CGAL and Feel++ to construct conforming terrain meshes.
-Its Gaya run measured tile-generation time from one to 64 workers.
+\hyperref[sec:app:specs:app-feelpp-ktirio-geom]{The Ktirio-Geom terrain benchmark}
+uses a mini-app to evaluate the meshing library. The Gaya campaign
+measured tile-generation time from one to 64 workers.
 
 \paragraph{Mesh adaptation and coupling.}
 Samurai's \hyperref[sec:app:specs:app-samurai-burgers-2d]{adaptive Burgers}
@@ -515,7 +515,7 @@ case} reports CPU timings, and the
 campaign in preparation.
 For \hyperref[sec:app:specs:app-feelpp-thermomeca-1]{partitioned
 thermomechanics}, Cast3M and MFEM supply reference results for the Feel++
-demonstrator under development.
+extended mini-app under development.
 
 \paragraph{Urban and industrial demonstrators.}
 The \hyperref[sec:pc5:ktirio-urban-building]{PC5 Ktirio Urban Building

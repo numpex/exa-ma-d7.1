@@ -884,6 +884,9 @@ pushes to the integration branches and manual runs. All WPs are rebuilt because
 even an edit outside a WP can change its external numbering. The workflow is
 also called by the tagged-release workflow, which attaches
 `exa-ma-workpackages-vX.Y.Z.zip` and waits for these checks before publication.
+The release includes separate `exa-ma-d02.pdf` and `exa-ma-exadi-demonstrators.pdf`
+assets. Build the co-design chapter locally with
+`latexmk --shell-escape -pdf standalone-exadi-demonstrators.tex`.
 Undefined citations/references, duplicate labels/destinations and missing glyphs
 fail the build. Layout warnings remain visible in the uploaded build logs.
 

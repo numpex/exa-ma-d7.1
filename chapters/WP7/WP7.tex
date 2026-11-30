@@ -65,8 +65,9 @@ simulation: terrain and building geometry, coupling of microclimate and
 building energy models, and execution and analysis of building ensembles.
 \Cref{sec:pc5:ktirio-urban-building} shows how the components fit together.
 
-The geometry workflow connects application inputs to Ktirio-Geom and its
-benchmark application, \texttt{app-feelpp-ktirio-geom}
+The demonstrator uses the Ktirio-Geom library to mesh its geographic inputs.
+The separate mini-app \texttt{app-feelpp-ktirio-geom} benchmarks
+terrain-generation configurations
 (\Cref{sec:app:specs:app-feelpp-ktirio-geom}). The Feel++ distributed ray
 tracer computes solar masks. For Paris 8\,km, the Building-only case
 completed at 32\,768 MPI ranks on 342 Discoverer nodes with field output

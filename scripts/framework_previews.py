@@ -128,16 +128,11 @@ def main():
             ['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
         if not re.fullmatch('[0-9a-f]{40,64}', revision):
             parser.error('Expected a full hexadecimal Git revision')
-        ref = re.sub(r'[^A-Za-z0-9._-]', '-', args.ref)
         output = ROOT / 'output/frameworks'
         output.mkdir(parents=True, exist_ok=True)
         version = tomllib.loads((ROOT / 'pyproject.toml').read_text())['project']['version']
         if not re.fullmatch(r'[A-Za-z0-9.+-]+', version):
             parser.error('Invalid project version')
-        (output / 'build-info.tex').write_text(
-            rf'\renewcommand{{\FrameworkReportVersion}}{{v{version}}}' + '\n'
-            + rf'\renewcommand{{\FrameworkBuildRef}}{{{ref}}}' + '\n'
-            + rf'\renewcommand{{\FrameworkBuildRevision}}{{{revision[:12]}}}' + '\n')
         (output / 'manifest.json').write_text(json.dumps({
             'report_version': version, 'ref': args.ref, 'revision': revision,
             'frameworks': catalogue, 'former_names': ALIASES,

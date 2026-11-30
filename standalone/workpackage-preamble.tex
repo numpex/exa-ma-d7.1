@@ -1,6 +1,7 @@
 % Shared WP environment; scientific text remains in the report sources.
 \usepackage{xr-hyper}
 \usepackage{numpex}
+\input{standalone/report-version}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{textcomp,amsmath,empheq,fancybox,anyfontsize,cleveref,standalone,import}
@@ -43,14 +44,17 @@
 \urlstyle{same}
 \ClearShipoutPictureBG
 \doiNumber{}
+\delivWP{WP\WPNumber}
+\delivWPName{\WPName}
+\delivCoverLabel{Contributions to \WPDeliverables}
+\delivName{2026 Work Package Contribution}
+\delivResponsible{}
+\delivDissLevel{PU}
 \delivFooterLabel{Exa-MA WP\WPNumber{} contribution}
 \fancyhf{}
 \fancyhead[L]{\small Exa-MA}
 \fancyhead[R]{\small WP\WPNumber{} -- contribution}
 \fancyfoot[C]{\small\thepage{} of \pageref{LastPage}}
-% report's titlepage resets page numbering; do not duplicate destination page.1.
-\BeforeBeginEnvironment{titlepage}{\hypersetup{pageanchor=false}}
-\AfterEndEnvironment{titlepage}{\hypersetup{pageanchor=true}}
 % Prepared by scripts/workpackage_previews.py. Only nonlocal labels are imported.
 \providecommand{\WPReferenceAux}{output/pdf/workpackages/wp\WPNumber-references}
 \providecommand{\WPReportPDF}{exa-ma-deliverables.pdf}
