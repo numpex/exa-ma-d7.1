@@ -564,11 +564,13 @@ to assess whether these models can support design optimisation across
 a large parameter space. The project connects WP2's work on scientific
 machine learning with industrial design.
 
-% Tokyo timings: app-feelpp-ktirio-geom results. LNCMI mesher fixes
-% and optimisations confirmed by Exa-MA coordination.
+% Tokyo timings: app-feelpp-ktirio-geom results. LNCMI prototype:
+% Sébastien Loriot's D0.2 review, 28 November 2026.
 \begin{samepage}
 \textbf{\href{https://geometryfactory.com/CGAL/}{GeometryFactory}.}
-The company develops and maintains CGAL with its academic partners.
+The company develops and maintains CGAL with its academic partners%
+\ifdefined\ExaMAStandaloneManagement\else
+\space(\hyperref[sec:CGAL:software]{CGAL software fiche})\fi.
 Its collaboration with Exa-MA covers two WP1 meshing problems.
 The University of Strasbourg team developed Ktirio-Geom's terrain
 meshing code. GeometryFactory helped the team accelerate it by
@@ -577,12 +579,19 @@ constrained Delaunay triangulation of the terrain tiles
 achieved a $25.6\times$ speedup with 32 worker threads relative to one
 on a single Gaya node\ifdefined\ExaMAStandaloneManagement\else
 \space(\hyperref[sec:app:specs:app-feelpp-ktirio-geom]{Ktirio-Geom benchmark})\fi.
-Meshing complex geometries from the LNCMI high-field magnet facility
-gave the teams test cases that led to bug fixes and optimisations in
-CGAL's 3D mesher\ifdefined\ExaMAStandaloneManagement\else
-\space(\hyperref[sec:CGAL:software]{CGAL software fiche})\fi.
+Complex geometries from the LNCMI high-field magnet facility served
+as test cases for a proof-of-concept non-Delaunay meshing pipeline
+that can handle large volumetric meshes.
 \par
 \end{samepage}
+
+\textbf{CGALSCALE} (CGAL Components at All Scales) is an Inria Innovation
+Lab project between Inria's TITANE team and GeometryFactory. It aims to
+develop distributed-memory and GPU implementations of CGAL components
+to process larger geometric datasets while preserving the robustness
+of exact geometric computation. The project complements WP1's work
+on scalable geometry processing\ifdefined\ExaMAStandaloneManagement\else
+\space(\hyperref[sec:wp1:cgalscale]{WP1 contribution})\fi.
 
 \subsection{Training and exchanges between teams}
 
@@ -634,3 +643,43 @@ brings together announcements and events from the Exa-MA
 NumPEx programme.
 
 \input{chapters/management/news-2026}
+
+\clearpage
+\subsection{Project directors' assessment}
+
+In 2026, all seven Exa-MA work packages were operational and made
+progress on their research and software programmes. Six people took
+up posts during the year, and only a few recruitment processes have
+yet to start.
+
+Research across the work packages led to new methods, software
+releases and application benchmarks. Among the year's highlights were
+larger simulations and more demanding solver and optimisation runs on
+French and European supercomputers. Courses, hands-on workshops and
+technical meetings helped researchers and developers put these methods
+into practice and share what they learned.
+
+Exa-MA now brings together academic teams, research facilities, SMEs
+and larger industrial groups around shared computational problems.
+Several related projects build on our results to address new scientific
+and industrial applications. These collaborations bring new questions
+back to the work packages, from how to couple physical models and use
+observations to how to run the resulting computations at scale.
+
+At the \href{https://exa-ma.numpex.fr/news/2027/20270118-20-ag.html}{General Assembly}
+in Talence on 18--20 January 2027, we will review these results
+together. The oral programme will give particular attention to the
+results of third-year PhD students. First- and second-year PhD students
+will present posters, alongside doctoral researchers from projects
+collaborating with Exa-MA. Their contributions will show the range of
+research taking shape across the project and its partnerships.
+
+In 2027, we expect these collaborations to deepen as the teams develop
+new methods and deploy their software on new systems. Shared
+applications and benchmarks will give us a common basis for testing
+portability and scaling as we extend hybrid CPU--GPU computing across
+the work packages and prepare the Exa-MA software stack for
+\href{https://www-hpc.cea.fr/en/AliceRecoque.html}{Alice Recoque}.
+
+\medskip
+\noindent\textit{Hélène Barucq and Christophe Prud'homme, Exa-MA project directors}
